@@ -28,4 +28,5 @@ These screenshots show the terminal at the different stages of building and runn
 | ![Linux: compiling succeeds](http://i.imgur.com/AwVaQDs.png) | ![Windows: compiling succeeds](http://i.imgur.com/QS3EmGE.png) |
 | ![Runnning the example on linux](http://i.imgur.com/AUSndW8.png) | ![Runnning the example on windows](http://i.imgur.com/QcLUkPC.png)|
 
+If there are Vive/SteamVR errors with getting the tracking example to work, see the [Vive troubleshooting guide](https://github.com/flipturnapps/CassieVrConrols/wiki/Vive-Troubleshooting).
 
